@@ -1,0 +1,6 @@
+image_path,v3_pred,v3_prob_fake,resnet_pred,resnet_prob_fake,avg_prob_fake,agreed,decision,reason
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\cropped_faces\IMG20240908093451.jpg,real,0.0,real,0.0,0.0,True,REAL,unanimous_confident
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\cropped_faces\IMG_20220820_213220.jpg,real,0.0003,real,0.0,0.0001,True,REAL,unanimous_confident
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\cropped_faces\f_462500_1986-02-21_2013.jpg,real,0.0035,real,0.0772,0.0404,True,REAL,unanimous_confident
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\cropped_faces\r_00619.jpg,real,0.0579,real,0.031,0.0444,True,REAL,unanimous_confident
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\cropped_faces\r_00894.jpg,real,0.3637,real,0.3489,0.3563,True,REVIEW,uncertain_avg_prob

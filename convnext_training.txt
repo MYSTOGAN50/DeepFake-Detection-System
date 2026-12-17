@@ -1,0 +1,70 @@
+Using Device: cuda | GPUs (2): ['Tesla T4', 'Tesla T4'] | DataParallel: False
+Dataset Loaded Successfully!
+Classes: {'fake': 0, 'real': 1}
+Training Batches: 20000
+Downloading: "https://download.pytorch.org/models/convnext_tiny-983f1562.pth" to /root/.cache/torch/hub/checkpoints/convnext_tiny-983f1562.pth
+100%|██████████| 109M/109M [00:00<00:00, 186MB/s]  
+
+Epoch [1/5] Starting...
+Epoch [1/5] Training: 100%
+ 20000/20000 [1:29:38<00:00,  3.93it/s, loss=0.0016]
+⏱️  Timings -> Train: 5378.91s | Val: 763.67s | Total: 6142.58s (102.38 mins)
+   Train Loss: 0.1590 | Train Acc: 92.91%
+   Val Loss:   0.0895 | Val Acc:   96.01%
+   Val Metrics -> Precision: 0.9756 | Recall: 0.9438 | F1-Score: 0.9594
+   --> Saved New Best Model Checkpoint (Val Acc: 96.01%)
+📁 Logs saved to /kaggle/working/convnext_tiny_training_log.csv and /kaggle/working/convnext_tiny_training_log.json
+
+Epoch [2/5] Starting...
+Epoch [2/5] Training: 100%
+ 20000/20000 [54:16<00:00,  5.96it/s, loss=0.2723]
+⏱️  Timings -> Train: 3256.37s | Val: 798.77s | Total: 4055.14s (67.59 mins)
+   Train Loss: 0.0884 | Train Acc: 96.17%
+   Val Loss:   0.0759 | Val Acc:   96.80%
+   Val Metrics -> Precision: 0.9600 | Recall: 0.9768 | F1-Score: 0.9683
+   --> Saved New Best Model Checkpoint (Val Acc: 96.80%)
+📁 Logs saved to /kaggle/working/convnext_tiny_training_log.csv and /kaggle/working/convnext_tiny_training_log.json
+
+Epoch [3/5] Starting...
+Epoch [3/5] Training: 100%
+ 20000/20000 [53:02<00:00,  6.09it/s, loss=0.0330]
+⏱️  Timings -> Train: 3182.37s | Val: 805.25s | Total: 3987.62s (66.46 mins)
+   Train Loss: 0.0723 | Train Acc: 96.92%
+   Val Loss:   0.0725 | Val Acc:   96.98%
+   Val Metrics -> Precision: 0.9724 | Recall: 0.9670 | F1-Score: 0.9697
+   --> Saved New Best Model Checkpoint (Val Acc: 96.98%)
+📁 Logs saved to /kaggle/working/convnext_tiny_training_log.csv and /kaggle/working/convnext_tiny_training_log.json
+
+Epoch [4/5] Starting...
+Epoch [4/5] Training: 100%
+ 20000/20000 [52:07<00:00,  6.50it/s, loss=0.2136]
+⏱️  Timings -> Train: 3127.47s | Val: 791.93s | Total: 3919.41s (65.32 mins)
+   Train Loss: 0.0620 | Train Acc: 97.38%
+   Val Loss:   0.0875 | Val Acc:   96.57%
+   Val Metrics -> Precision: 0.9521 | Recall: 0.9808 | F1-Score: 0.9662
+📁 Logs saved to /kaggle/working/convnext_tiny_training_log.csv and /kaggle/working/convnext_tiny_training_log.json
+
+Reached 304.5 mins cap. Stopping before starting another epoch.
+
+Training Complete! Best Validation Accuracy: 96.98%
+
+=== Test Set Evaluation (Best Checkpoint) ===
+Test Time: 714.37s | Total Run Time: 316.42 mins
+Test Loss: 0.0714 | Test Acc: 96.96%
+Test Metrics -> Precision: 0.9721 | Recall: 0.9669 | F1-Score: 0.9695
+
+Confusion Matrix (rows=actual [0=fake, 1=real], cols=pred [0=fake, 1=real]):
+[[19443   556]
+ [  661 19338]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    fake (0)     0.9671    0.9722    0.9697     19999
+    real (1)     0.9721    0.9669    0.9695     19999
+
+    accuracy                         0.9696     39998
+   macro avg     0.9696    0.9696    0.9696     39998
+weighted avg     0.9696    0.9696    0.9696     39998
+
+📁 Test metrics saved to /kaggle/working/convnext_tiny_metrics.json

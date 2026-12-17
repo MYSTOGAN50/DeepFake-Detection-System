@@ -1,0 +1,46 @@
+{
+    "model": "ConvNeXt-Tiny",
+    "test_loss": 0.0714,
+    "test_acc": 96.96,
+    "precision": 0.9721,
+    "recall": 0.9669,
+    "f1_score": 0.9695,
+    "confusion_matrix": [
+        [
+            19443,
+            556
+        ],
+        [
+            661,
+            19338
+        ]
+    ],
+    "classification_report": {
+        "fake": {
+            "precision": 0.9671209709510545,
+            "recall": 0.9721986099304966,
+            "f1-score": 0.9696531431563723,
+            "support": 19999.0
+        },
+        "real": {
+            "precision": 0.9720518749371669,
+            "recall": 0.9669483474173709,
+            "f1-score": 0.9694933948311734,
+            "support": 19999.0
+        },
+        "accuracy": 0.9695734786739337,
+        "macro avg": {
+            "precision": 0.9695864229441107,
+            "recall": 0.9695734786739337,
+            "f1-score": 0.9695732689937728,
+            "support": 39998.0
+        },
+        "weighted avg": {
+            "precision": 0.9695864229441108,
+            "recall": 0.9695734786739337,
+            "f1-score": 0.9695732689937729,
+            "support": 39998.0
+        }
+    },
+    "total_run_minutes": 316.42
+}

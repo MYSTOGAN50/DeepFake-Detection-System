@@ -1,0 +1,65 @@
+(venv) PS H:\XAMPP\htdocs\Proj\Gemini> python train_efficientnet_b0.py
+Using Device: privateuseone:0
+Dataset Loaded Successfully!
+Classes: {'fake': 0, 'real': 1}
+Training Batches: 20000
+
+Epoch [1/5] Starting...
+Epoch [1/5] Training:   0%|                                                                                                                                   | 0/20000 [00:00<?, ?it/s]H:\XAMPP\htdocs\Proj\venv\lib\site-packages\torch\nn\functional.py:3244: UserWarning: The operator 'aten::log_sigmoid_forward' is not currently supported on the DML backend and will fall back to run on the CPU. This may have performance implications. (Triggered internally at C:\__w\1\s\pytorch-directml-plugin\torch_directml\csrc\dml\dml_cpu_fallback.cpp:17.)
+  return torch.binary_cross_entropy_with_logits(input, target, weight, pos_weight, reduction_enum)
+⏱️  Timings -> Train: 7996.38s | Val: 312.25s | Total: 8308.63s (138.48 mins)
+   Train Loss: 0.1885 | Train Acc: 91.80%
+   Val Loss:   0.0901 | Val Acc:   96.14%
+   Val Metrics -> Precision: 0.9688 | Recall: 0.9535 | F1-Score: 0.9610      
+   --> Saved New Best Model Checkpoint (Val Acc: 96.14%)
+
+Epoch [2/5] Starting...
+⏱️  Timings -> Train: 7677.05s | Val: 314.30s | Total: 7991.35s (133.19 mins)
+   Train Loss: 0.0924 | Train Acc: 96.04%
+   Val Loss:   0.1026 | Val Acc:   95.51%
+   Val Metrics -> Precision: 0.9699 | Recall: 0.9395 | F1-Score: 0.9544
+
+Epoch [3/5] Starting...
+⏱️  Timings -> Train: 7810.96s | Val: 310.82s | Total: 8121.78s (135.36 mins)
+   Train Loss: 0.0645 | Train Acc: 97.18%
+   Val Loss:   0.0584 | Val Acc:   97.50%
+   Val Metrics -> Precision: 0.9726 | Recall: 0.9775 | F1-Score: 0.9750
+   --> Saved New Best Model Checkpoint (Val Acc: 97.50%)
+
+Epoch [4/5] Starting...
+⏱️  Timings -> Train: 7691.93s | Val: 311.59s | Total: 8003.53s (133.39 mins)
+   Train Loss: 0.0449 | Train Acc: 98.00%
+   Val Loss:   0.0570 | Val Acc:   97.66%
+   Val Metrics -> Precision: 0.9769 | Recall: 0.9764 | F1-Score: 0.9766
+   --> Saved New Best Model Checkpoint (Val Acc: 97.66%)
+
+Epoch [5/5] Starting...
+⏱️  Timings -> Train: 7771.97s | Val: 313.84s | Total: 8085.81s (134.76 mins)
+   Train Loss: 0.0326 | Train Acc: 98.58%
+   Val Loss:   0.0513 | Val Acc:   97.96%
+   Val Metrics -> Precision: 0.9832 | Recall: 0.9759 | F1-Score: 0.9795
+   --> Saved New Best Model Checkpoint (Val Acc: 97.96%)
+
+Training Complete! Best Validation Accuracy: 97.96%
+📁 Logs successfully saved to efficientnet_b0_training_log.csv and efficientnet_b0_training_log.json
+
+=== Test Set Evaluation (Best Checkpoint) ===
+Test Time: 316.06s | Total Run Time: 680.48 mins
+Test Loss: 0.0532 | Test Acc: 97.87%
+Test Metrics -> Precision: 0.9821 | Recall: 0.9752 | F1-Score: 0.9786
+
+Confusion Matrix (rows=actual [0=fake, 1=real], cols=pred [0=fake, 1=real]):
+[[19644   355]
+ [  496 19503]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    fake (0)     0.9754    0.9822    0.9788     19999
+    real (1)     0.9821    0.9752    0.9786     19999
+
+    accuracy                         0.9787     39998
+   macro avg     0.9787    0.9787    0.9787     39998
+weighted avg     0.9787    0.9787    0.9787     39998
+
+📁 Test metrics saved to efficientnet_b0_metrics.json

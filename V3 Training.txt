@@ -1,0 +1,47 @@
+Using Device: privateuseone:0
+Dataset Loaded Successfully!
+Classes: {'fake': 0, 'real': 1}
+Training Batches: 10000
+Downloading: "https://download.pytorch.org/models/mobilenet_v3_large-5c1a4163.pth" to C:\Users\DESIGNER/.cache\torch\hub\checkpoints\mobilenet_v3_large-5c1a4163.pth
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████| 21.1M/21.1M [00:05<00:00, 3.91MB/s]
+Epoch [1/5] Training:   0%|                                                                                            | 0/10000 [00:00<?, ?it/s]H:\XAMPP\htdocs\Proj\venv\lib\site-packages\torch\nn\functional.py:3244: UserWarning: The operator 'aten::log_sigmoid_forward' is not currently supported on the DML backend and will fall back to run on the CPU. This may have performance implications. (Triggered internally at C:\__w\1\s\pytorch-directml-plugin\torch_directml\csrc\dml\dml_cpu_fallback.cpp:17.)
+  return torch.binary_cross_entropy_with_logits(input, target, weight, pos_weight, reduction_enum)
+Epoch [1/5] Training: 100%|█████████████████████████████████████████████████████████████████| 10000/10000 [1:33:05<00:00,  1.79it/s, loss=0.1862]
+⏱️  Timings -> Train: 5585.40s | Val: 276.67s | Total: 5862.07s (97.70 mins)
+   Train Loss: 0.1923 | Train Acc: 91.53%
+   Val Loss:   0.1087 | Val Acc:   95.26%
+   Val Metrics -> Precision: 0.9429 | Recall: 0.9635 | F1-Score: 0.9531
+   --> Saved New Best Model Checkpoint (Val Acc: 95.26%)
+
+Epoch [2/5] Training: 100%|█████████████████████████████████████████████████████████████████| 10000/10000 [1:25:44<00:00,  1.94it/s, loss=0.1605] 
+⏱️  Timings -> Train: 5144.71s | Val: 275.82s | Total: 5420.53s (90.34 mins)
+   Train Loss: 0.0965 | Train Acc: 95.86%
+   Val Loss:   0.0824 | Val Acc:   96.44%
+   Val Metrics -> Precision: 0.9524 | Recall: 0.9777 | F1-Score: 0.9648
+   --> Saved New Best Model Checkpoint (Val Acc: 96.44%)
+
+Epoch [3/5] Training: 100%|█████████████████████████████████████████████████████████████████| 10000/10000 [1:26:17<00:00,  1.93it/s, loss=0.0393] 
+⏱️  Timings -> Train: 5177.45s | Val: 276.34s | Total: 5453.79s (90.90 mins)
+   Train Loss: 0.0672 | Train Acc: 97.08%
+   Val Loss:   0.0662 | Val Acc:   97.13%
+   Val Metrics -> Precision: 0.9660 | Recall: 0.9769 | F1-Score: 0.9714
+   --> Saved New Best Model Checkpoint (Val Acc: 97.13%)
+
+Epoch [4/5] Training: 100%|█████████████████████████████████████████████████████████████████| 10000/10000 [1:26:32<00:00,  1.93it/s, loss=0.0552] 
+⏱️  Timings -> Train: 5192.93s | Val: 276.52s | Total: 5469.45s (91.16 mins)
+   Train Loss: 0.0466 | Train Acc: 97.97%
+   Val Loss:   0.0578 | Val Acc:   97.61%
+   Val Metrics -> Precision: 0.9767 | Recall: 0.9755 | F1-Score: 0.9761
+   --> Saved New Best Model Checkpoint (Val Acc: 97.61%)
+
+Epoch [5/5] Training: 100%|█████████████████████████████████████████████████████████████████| 10000/10000 [1:27:03<00:00,  1.91it/s, loss=0.0379] 
+⏱️  Timings -> Train: 5223.58s | Val: 276.54s | Total: 5500.12s (91.67 mins)
+   Train Loss: 0.0334 | Train Acc: 98.53%
+   Val Loss:   0.0549 | Val Acc:   97.75%
+   Val Metrics -> Precision: 0.9758 | Recall: 0.9793 | F1-Score: 0.9776
+   --> Saved New Best Model Checkpoint (Val Acc: 97.75%)
+
+
+Training Complete! Best Validation Accuracy: 97.75%
+📁 Logs successfully saved to training_log.csv and training_log.json
+(venv) PS H:\XAMPP\htdocs\Proj\Gemini> 

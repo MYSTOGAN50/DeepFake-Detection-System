@@ -1,0 +1,15 @@
+(venv) PS H:\XAMPP\htdocs\Proj\Gemini> python evaluate_resnet50.py
+Using Device: privateuseone:0
+Test Images Found: 39998
+Class Mapping: {'fake': 0, 'real': 1}
+Evaluating ResNet-50 Test Set: 100%|█████████████████████████████████████████████████████████████████████████| 1250/1250 [05:45<00:00,  3.61it/s]
+
+ResNet-50 Test Evaluation Complete in 345.80s (5.76 mins)
+Test Accuracy : 97.97%
+Precision     : 0.9750
+Recall        : 0.9847
+F1-Score      : 0.9798
+
+Confusion Matrix (rows = actual, cols = predicted):
+[[19494   505]
+ [  305 19694]]

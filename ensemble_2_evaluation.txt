@@ -1,0 +1,15 @@
+Using Device: privateuseone:0
+Test Images Found: 39998 | Class Mapping: {'fake': 0, 'real': 1}
+Evaluating V3 + ResNet-50 Ensemble: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████| 1250/1250 [05:32<00:00,  3.76it/s]
+
+=== V3 + ResNet-50 Ensemble Test Evaluation (5.55 mins) ===
+MobileNetV3-Large Alone : 97.70%
+ResNet-50 Alone         : 97.97%
+Soft-Vote Ensemble (All): 98.31% | Prec: 0.9802 | Rec: 0.9861 | F1: 0.9831
+Decisive Calls (No REVIEW): 99.15% on 38871/39998 images (97.18% coverage)
+Routed to REVIEW        : 1127/39998 images (2.82%)
+
+Soft-Vote Confusion Matrix (rows=actual [0=fake, 1=real], cols=pred [0=fake, 1=real]):
+[[19600   399]
+ [  278 19721]]
+(venv) PS H:\XAMPP\htdocs\Proj\Gemini> 

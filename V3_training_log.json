@@ -1,0 +1,100 @@
+{
+    "project_info": {
+        "model_architecture": "MobileNetV3-Large",
+        "initial_weights": "ImageNet Pretrained (MobileNet_V3_Large_Weights.DEFAULT)",
+        "dataset_path": "H:\\Project_D\\deepfakefusion_v2_sixsource_dataset"
+    },
+    "hyperparameters": {
+        "batch_size": 32,
+        "total_epochs": 5,
+        "learning_rate": 0.0001,
+        "image_size": 224
+    },
+    "history": [
+        {
+            "epoch": 1,
+            "timings": {
+                "train_time_sec": 5585.4,
+                "val_time_sec": 276.67,
+                "total_epoch_time_sec": 5862.07
+            },
+            "performance": {
+                "train_loss": 0.1923,
+                "train_acc": 0.9153,
+                "val_loss": 0.1087,
+                "val_acc": 0.9526,
+                "precision": 0.9429,
+                "recall": 0.9635,
+                "f1_score": 0.9531
+            }
+        },
+        {
+            "epoch": 2,
+            "timings": {
+                "train_time_sec": 5144.71,
+                "val_time_sec": 275.82,
+                "total_epoch_time_sec": 5420.53
+            },
+            "performance": {
+                "train_loss": 0.0965,
+                "train_acc": 0.9586,
+                "val_loss": 0.0824,
+                "val_acc": 0.9644,
+                "precision": 0.9524,
+                "recall": 0.9777,
+                "f1_score": 0.9648
+            }
+        },
+        {
+            "epoch": 3,
+            "timings": {
+                "train_time_sec": 5177.45,
+                "val_time_sec": 276.34,
+                "total_epoch_time_sec": 5453.79
+            },
+            "performance": {
+                "train_loss": 0.0672,
+                "train_acc": 0.9708,
+                "val_loss": 0.0662,
+                "val_acc": 0.9713,
+                "precision": 0.966,
+                "recall": 0.9769,
+                "f1_score": 0.9714
+            }
+        },
+        {
+            "epoch": 4,
+            "timings": {
+                "train_time_sec": 5192.93,
+                "val_time_sec": 276.52,
+                "total_epoch_time_sec": 5469.45
+            },
+            "performance": {
+                "train_loss": 0.0466,
+                "train_acc": 0.9797,
+                "val_loss": 0.0578,
+                "val_acc": 0.9761,
+                "precision": 0.9767,
+                "recall": 0.9755,
+                "f1_score": 0.9761
+            }
+        },
+        {
+            "epoch": 5,
+            "timings": {
+                "train_time_sec": 5223.58,
+                "val_time_sec": 276.54,
+                "total_epoch_time_sec": 5500.12
+            },
+            "performance": {
+                "train_loss": 0.0334,
+                "train_acc": 0.9853,
+                "val_loss": 0.0549,
+                "val_acc": 0.9775,
+                "precision": 0.9758,
+                "recall": 0.9793,
+                "f1_score": 0.9776
+            }
+        }
+    ]
+}

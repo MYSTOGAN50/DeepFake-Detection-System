@@ -1,0 +1,13 @@
+image_path,s1_v3_pred,s1_v3_fake,s1_res_pred,s1_res_fake,s1_avg_fake,stage2_ran,crop_mode,s2_v3_fake,s2_res_fake,s2_avg_fake,final_decision,decision_reason
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\IMG20240908093451.jpg,real,0.0001,fake,0.6181,0.3091,True,FaceBox(1186x1186),0.0,0.0,0.0,REAL,stage2_crop_cleared (FaceBox(1186x1186))
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\IMG_20220820_213220.jpg,real,0.0763,fake,0.6833,0.3798,True,FaceBox(228x228),0.7417,0.8261,0.7839,REVIEW,"stage2_retained_review (FaceBox(228x228), s2_avg=0.78)"
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\PROFILE.jpg,real,0.0406,real,0.006,0.0233,False,,,,,REAL,stage1_unanimous_confident
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\Screenshot 2025-02-16 171904.png,real,0.0002,real,0.2312,0.1157,False,,,,,REAL,stage1_unanimous_confident
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\f11.jpg,fake,1.0,fake,0.9984,0.9992,False,,,,,FAKE,stage1_unanimous_confident
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\f128.jpg,fake,0.9999,fake,1.0,1.0,False,,,,,FAKE,stage1_unanimous_confident
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\f_462500_1986-02-21_2013.jpg,real,0.0032,fake,0.673,0.3381,True,FaceBox(370x370),0.0027,0.0601,0.0314,REAL,stage2_crop_cleared (FaceBox(370x370))
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\r_00619.jpg,real,0.1983,fake,0.9543,0.5763,True,FaceBox(396x396),0.0575,0.0238,0.0406,REAL,stage2_crop_cleared (FaceBox(396x396))
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\r_00856.jpg,real,0.0081,real,0.0079,0.008,False,,,,,REAL,stage1_unanimous_confident
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\r_00894.jpg,real,0.0432,fake,0.9997,0.5214,True,CenterFallback,0.0432,0.9997,0.5214,REVIEW,"stage2_retained_review (CenterFallback, s2_avg=0.52)"
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\test_fake_000001613_new_140k_real_fake_faces.jpg,fake,1.0,fake,1.0,1.0,False,,,,,FAKE,stage1_unanimous_confident
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\test_real_000000906_new_gravex_real.jpg,real,0.0,real,0.0,0.0,False,,,,,REAL,stage1_unanimous_confident

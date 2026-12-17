@@ -1,0 +1,13 @@
+image_path,prediction,confidence_pct,prob_real,prob_fake
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\IMG20240908093451.jpg,real,99.99,0.9999,0.0001
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\IMG_20220820_213220.jpg,real,92.37,0.9237,0.0763
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\PROFILE.jpg,real,95.94,0.9594,0.0406
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\Screenshot 2025-02-16 171904.png,real,99.98,0.9998,0.0002
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\f11.jpg,fake,100,0,1
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\f128.jpg,fake,99.99,0.0001,0.9999
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\f_462500_1986-02-21_2013.jpg,real,99.68,0.9968,0.0032
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\r_00619.jpg,real,80.17,0.8017,0.1983
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\r_00856.jpg,real,99.19,0.9919,0.0081
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\r_00894.jpg,real,95.68,0.9568,0.0432
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\test_fake_000001613_new_140k_real_fake_faces.jpg,fake,100,0,1
+H:\XAMPP\htdocs\Proj\Gpt\try\New folder\test_real_000000906_new_gravex_real.jpg,real,100,1,0

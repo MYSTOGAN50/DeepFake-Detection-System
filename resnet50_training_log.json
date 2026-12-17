@@ -1,0 +1,83 @@
+{
+    "project_info": {
+        "model_architecture": "ResNet-50",
+        "initial_weights": "ImageNet Pretrained (ResNet50_Weights.DEFAULT)",
+        "dataset_path": "H:\\Project_D\\deepfakefusion_v2_sixsource_dataset"
+    },
+    "hyperparameters": {
+        "batch_size": 32,
+        "total_epochs": 4,
+        "learning_rate": 0.0001,
+        "image_size": 224
+    },
+    "history": [
+        {
+            "epoch": 1,
+            "timings": {
+                "train_time_sec": 8332.82,
+                "val_time_sec": 346.0,
+                "total_epoch_time_sec": 8678.82
+            },
+            "performance": {
+                "train_loss": 0.1714,
+                "train_acc": 0.9243,
+                "val_loss": 0.0955,
+                "val_acc": 0.9581,
+                "precision": 0.9568,
+                "recall": 0.9596,
+                "f1_score": 0.9582
+            }
+        },
+        {
+            "epoch": 2,
+            "timings": {
+                "train_time_sec": 7757.85,
+                "val_time_sec": 346.11,
+                "total_epoch_time_sec": 8103.96
+            },
+            "performance": {
+                "train_loss": 0.0851,
+                "train_acc": 0.9626,
+                "val_loss": 0.0673,
+                "val_acc": 0.9692,
+                "precision": 0.9562,
+                "recall": 0.9835,
+                "f1_score": 0.9696
+            }
+        },
+        {
+            "epoch": 3,
+            "timings": {
+                "train_time_sec": 7705.89,
+                "val_time_sec": 346.6,
+                "total_epoch_time_sec": 8052.49
+            },
+            "performance": {
+                "train_loss": 0.0533,
+                "train_acc": 0.9766,
+                "val_loss": 0.0554,
+                "val_acc": 0.9755,
+                "precision": 0.9718,
+                "recall": 0.9793,
+                "f1_score": 0.9755
+            }
+        },
+        {
+            "epoch": 4,
+            "timings": {
+                "train_time_sec": 7710.38,
+                "val_time_sec": 365.94,
+                "total_epoch_time_sec": 8076.32
+            },
+            "performance": {
+                "train_loss": 0.0318,
+                "train_acc": 0.986,
+                "val_loss": 0.0455,
+                "val_acc": 0.9803,
+                "precision": 0.9749,
+                "recall": 0.9859,
+                "f1_score": 0.9804
+            }
+        }
+    ]
+}

@@ -1,0 +1,38 @@
+(venv) PS H:\XAMPP\htdocs\Proj\Gemini> python train_resnet50.py
+Using Device: privateuseone:0
+Dataset Loaded Successfully!
+Classes: {'fake': 0, 'real': 1}
+Training Batches: 10000        
+Epoch [1/4] Training:   0%|                                                                                            | 0/10000 [00:00<?, ?it/s]H:\XAMPP\htdocs\Proj\venv\lib\site-packages\torch\nn\functional.py:3244: UserWarning: The operator 'aten::log_sigmoid_forward' is not currently supported on the DML backend and will fall back to run on the CPU. This may have performance implications. (Triggered internally at C:\__w\1\s\pytorch-directml-plugin\torch_directml\csrc\dml\dml_cpu_fallback.cpp:17.)
+  return torch.binary_cross_entropy_with_logits(input, target, weight, pos_weight, reduction_enum)
+Epoch [1/4] Training: 100%|█████████████████████████████████████████████████████████████████| 10000/10000 [2:18:52<00:00,  1.20it/s, loss=0.2363]
+⏱️  Timings -> Train: 8332.82s | Val: 346.00s | Total: 8678.82s (144.65 mins)
+   Train Loss: 0.1714 | Train Acc: 92.43%
+   Val Loss:   0.0955 | Val Acc:   95.81%
+   Val Metrics -> Precision: 0.9568 | Recall: 0.9596 | F1-Score: 0.9582
+   --> Saved New Best Model Checkpoint (Val Acc: 95.81%)
+
+Epoch [2/4] Training: 100%|█████████████████████████████████████████████████████████████████| 10000/10000 [2:09:17<00:00,  1.29it/s, loss=0.0652] 
+⏱️  Timings -> Train: 7757.85s | Val: 346.11s | Total: 8103.96s (135.07 mins)
+   Train Loss: 0.0851 | Train Acc: 96.26%
+   Val Loss:   0.0673 | Val Acc:   96.92%
+   Val Metrics -> Precision: 0.9562 | Recall: 0.9835 | F1-Score: 0.9696
+   --> Saved New Best Model Checkpoint (Val Acc: 96.92%)
+
+Epoch [3/4] Training: 100%|█████████████████████████████████████████████████████████████████| 10000/10000 [2:08:25<00:00,  1.30it/s, loss=0.0278] 
+⏱️  Timings -> Train: 7705.89s | Val: 346.60s | Total: 8052.49s (134.21 mins)
+   Train Loss: 0.0533 | Train Acc: 97.66%
+   Val Loss:   0.0554 | Val Acc:   97.55%
+   Val Metrics -> Precision: 0.9718 | Recall: 0.9793 | F1-Score: 0.9755
+   --> Saved New Best Model Checkpoint (Val Acc: 97.55%)
+
+Epoch [4/4] Training: 100%|█████████████████████████████████████████████████████████████████| 10000/10000 [2:08:30<00:00,  1.30it/s, loss=0.0017] 
+⏱️  Timings -> Train: 7710.38s | Val: 365.94s | Total: 8076.32s (134.61 mins)
+   Train Loss: 0.0318 | Train Acc: 98.60%
+   Val Loss:   0.0455 | Val Acc:   98.03%
+   Val Metrics -> Precision: 0.9749 | Recall: 0.9859 | F1-Score: 0.9804
+   --> Saved New Best Model Checkpoint (Val Acc: 98.03%)
+
+
+Training Complete! Best Validation Accuracy: 98.03%
+📁 Logs successfully saved to resnet50_training_log.csv and resnet50_training_log.json

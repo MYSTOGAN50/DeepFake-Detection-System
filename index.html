@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Deepfake Detector</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; }
+    .box { border: 1px solid #ddd; border-radius: 8px; padding: 20px; margin-top: 16px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 4px; font-weight: bold; }
+    .REAL { background: #d1fae5; color: #065f46; }
+    .FAKE { background: #fee2e2; color: #991b1b; }
+    .REVIEW { background: #fef3c7; color: #92400e; }
+    img { max-width: 100%; max-height: 280px; margin-top: 12px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h2>5-Model Deepfake Image Detector</h2>
+  <input type="file" id="imgInput" accept="image/*" />
+  <button id="btn">Analyze Image</button>
+  <div><img id="preview" style="display:none;" /></div>
+  <div id="result" class="box" style="display:none;"></div>
+
+  <script>
+    const input = document.getElementById("imgInput");
+    const preview = document.getElementById("preview");
+    const resultDiv = document.getElementById("result");
+
+    input.addEventListener("change", () => {
+      if (input.files[0]) {
+        preview.src = URL.createObjectURL(input.files[0]);
+        preview.style.display = "block";
+      }
+    });
+
+    document.getElementById("btn").addEventListener("click", async () => {
+      if (!input.files[0]) return alert("Please select an image first.");
+      const formData = new FormData();
+      formData.append("file", input.files[0]);
+
+      resultDiv.style.display = "block";
+      resultDiv.innerHTML = "Running 5-model ensemble...";
+
+      const res = await fetch("http://127.0.0.1:8000/predict", {
+        method: "POST",
+        body: formData
+      });
+      const data = await res.json();
+
+      const scoresHtml = Object.entries(data.model_scores)
+        .map(([k, v]) => `<li><b>${k}</b>: p_real = ${v.toFixed(4)}</li>`)
+        .join("");
+
+      resultDiv.innerHTML = `
+        <p>
+          <span class="badge ${data.status === 'REVIEW' ? 'REVIEW' : data.predicted_class}">${data.status === 'REVIEW' ? 'REVIEW (' + data.predicted_class + ')' : data.predicted_class}</span>
+          &nbsp;<b>Avg P(Real):</b> ${data.avg_p_real.toFixed(4)} (${data.votes_real}/${data.total_models} models voted REAL)
+        </p>
+        <ul>${scoresHtml}</ul>
+      `;
+    });
+  </script>
+</body>
+</html>
